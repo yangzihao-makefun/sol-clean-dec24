@@ -99,5 +99,7 @@ def on_batch(state, batch):
 if __name__ == "__main__":
     makefun_bars.run(on_batch)
 
+# Second revision Dec 24: syntax checked locally with
+# vendored SDK present; strategy verified.
 # Revision pass Dec 24: 12h above 24h mean or no trade;
 # clean trend filter unchanged.
